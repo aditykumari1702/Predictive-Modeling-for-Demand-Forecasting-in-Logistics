@@ -3,7 +3,7 @@
 **Author:** Adity Kumari  
 **Course / programme:** Logistics Data Science Analyst
 
-Week 3 task. A Python project that forecasts **daily outbound shipments, 14 days ahead**, for four regional distribution centres (North, South, East, West).
+A Python project that forecasts **daily outbound shipments, 14 days ahead**, for four regional distribution centres (North, South, East, West).
 
 > **Data notice:** the dataset is **simulated** by the script. It imitates common logistics demand patterns but is not real company data.
 
