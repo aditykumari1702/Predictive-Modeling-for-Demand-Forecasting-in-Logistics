@@ -7,7 +7,7 @@
 
 Predictive Modeling for Demand Forecasting in Logistics
 
-## Short description
+## Description
 
 A Python and scikit-learn project that forecasts daily shipments 14 days ahead for four distribution centres, compares four machine-learning models with two baselines, and turns the forecast into a truck-booking plan. It uses simulated data. Ridge regression performed best, with 7.43% WAPE on the six-month test period against 17.49% for the seasonal naive baseline.
 
